@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Home</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      background: #f4f4f5;
+      color: #18181b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+    .card {
+      width: 100%;
+      max-width: 640px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    }
+    h1 {
+      margin: 0 0 1.5rem;
+      font-size: 1.6rem;
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .full {
+      grid-column: 1 / -1;
+    }
+    label {
+      display: block;
+      margin-bottom: 0.35rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+    input {
+      width: 100%;
+      padding: 0.65rem 0.75rem;
+      border: 1px solid #d4d4d8;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    input:focus {
+      outline: none;
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+    }
+    .actions {
+      margin-top: 1.25rem;
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    button, .back-link {
+      border: none;
+      border-radius: 8px;
+      padding: 0.75rem 1.2rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    button {
+      background: #18181b;
+      color: #fff;
+    }
+    button:hover { background: #27272a; }
+    .back-link {
+      background: #fff;
+      color: #18181b;
+      border: 1px solid #d4d4d8;
+    }
+    .back-link:hover { background: #f4f4f5; }
+    @media (max-width: 640px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Add Home</h1>
+    <form action="/verification" method="post" autocomplete="on">
+      <div class="grid">
+        <div class="full">
+          <label for="hostName">Host Name</label>
+          <input id="hostName" name="hostName" type="text" required />
+        </div>
+
+        <div>
+          <label for="location">Location</label>
+          <input id="location" name="location" type="text" required />
+        </div>
+
+        <div>
+          <label for="address">Address</label>
+          <input id="address" name="address" type="text" required />
+        </div>
+
+        <div>
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+
+        <div>
+          <label for="phoneNumber">Phone Number</label>
+          <input id="phoneNumber" name="phoneNumber" type="tel" required />
+        </div>
+
+        <div>
+          <label for="whatsappNumber">Whatsapp Number</label>
+          <input id="whatsappNumber" name="whatsappNumber" type="tel" required />
+        </div>
+
+        <div>
+          <label for="expectedPrice">Expected Price Per Night of Stay</label>
+          <input id="expectedPrice" name="expectedPrice" type="number" min="1" step="1" required />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="submit">Submit Home Details</button>
+        <a class="back-link" href="/become-a-host">Back</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

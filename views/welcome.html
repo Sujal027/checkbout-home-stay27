@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      color: #18181b;
+      background: #fafafa;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.5rem;
+      background: #fff;
+      border-bottom: 1px solid #e4e4e7;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+    .logo a {
+      color: inherit;
+      text-decoration: none;
+    }
+    header a {
+      color: #18181b;
+      text-decoration: none;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      border: 1px solid #d4d4d8;
+    }
+    header a:hover {
+      background: #f4f4f5;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+    .hero h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .badge {
+      display: inline-block;
+      margin-bottom: 1rem;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #166534;
+      background: #dcfce7;
+      border-radius: 999px;
+    }
+    .hero p {
+      margin: 0 0 2rem;
+      font-size: 1.0625rem;
+      color: #52525b;
+      line-height: 1.55;
+      max-width: 36rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .btn-primary {
+      display: inline-block;
+      padding: 0.65rem 1.25rem;
+      background: #18181b;
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      border-radius: 8px;
+    }
+    .btn-primary:hover {
+      background: #27272a;
+    }
+    .btn-secondary {
+      display: inline-block;
+      padding: 0.65rem 1.25rem;
+      background: #fff;
+      color: #18181b;
+      text-decoration: none;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      border-radius: 8px;
+      border: 1px solid #d4d4d8;
+    }
+    .btn-secondary:hover {
+      background: #f4f4f5;
+    }
+    .btn-host {
+      display: inline-block;
+      padding: 0.65rem 1.25rem;
+      background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%);
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      border-radius: 8px;
+    }
+    .btn-host:hover {
+      filter: brightness(1.08);
+    }
+    .card .card-link {
+      display: inline-block;
+      margin-top: 0.75rem;
+      color: #5b21b6;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.875rem;
+    }
+    .card .card-link:hover {
+      text-decoration: underline;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-top: 2.5rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 1.5rem;
+      border: 1px solid #e4e4e7;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+    .card h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.0625rem;
+      font-weight: 600;
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.875rem;
+      color: #71717a;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="logo"><a href="/explore-stays">Stay</a></span>
+    <a href="/">Back to home</a>
+  </header>
+  <main>
+    <section class="hero">
+      <span class="badge">Account created</span>
+      <h1 id="welcome-heading">Welcome!</h1>
+      <p>
+        You&apos;re all set. Start exploring places to stay, save favorites, and
+        plan your next trip from here.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="/explore-stays">Explore stays</a>
+        <a class="btn-host" href="/become-a-host">Become a host</a>
+        
+      </div>
+    </section>
+    <section class="cards" aria-label="Next steps">
+      <article class="card">
+        <h2>Search destinations</h2>
+        <p>Browse cities and neighborhoods to find a place that fits your trip.</p>
+      </article>
+      <article class="card">
+        <h2>Become a host</h2>
+        <p>List your space and earn when guests book. Learn what hosting involves and get started.</p>
+        <a class="card-link" href="/become-a-host">Become a host →</a>
+      </article>
+      <article class="card">
+        <h2>Complete your profile</h2>
+        <p>Add travel preferences later so recommendations feel more personal.</p>
+      </article>
+      <article class="card">
+        <h2>Need help?</h2>
+        <p>Visit the main site anytime from <a href="/" style="color:#18181b;font-weight:600;">the home page</a>.</p>
+      </article>
+    </section>
+  </main>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var name = params.get('name');
+      var el = document.getElementById('welcome-heading');
+      if (name && el) {
+        try {
+          el.textContent = 'Welcome, ' + decodeURIComponent(name) + '!';
+        } catch (e) {
+          el.textContent = 'Welcome, ' + name + '!';
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

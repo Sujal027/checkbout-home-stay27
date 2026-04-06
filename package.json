@@ -1,0 +1,23 @@
+{
+  "name": "airbnb-11",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "sujal",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js"
+  },
+  "dependencies": {
+    "db": "^6.0.3",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "mongo": "^0.1.0",
+    "nodemailer": "^8.0.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
